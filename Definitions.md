@@ -23,3 +23,8 @@ A debt is a technical debt item. In this api, it is also categorized as shown be
 | pending     | a new debt item                        |
 | in_progress | actively being worked on               |
 | remediated  | a debt item that is no longer an issue |
+
+## Team
+A team is a collection of engineers who are responsible for the ongoing development, maintenance, and up time of a service. 
+
+Currently teams only have a name and id. 
