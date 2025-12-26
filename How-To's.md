@@ -1,1 +1,0 @@
-This page will demonstrate basic how to's for set up, running a demos, etc. 
