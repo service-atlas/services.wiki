@@ -1,3 +1,12 @@
+## Service Tiers
+
+Service Tiers provide a simple, shared way to describe how critical a service is to the overall operation of a system.
+
+Rather than modeling detailed reliability guarantees or enforcing policy, tiers act as **high-level signals** that help teams quickly understand which services matter most and where failures would have the greatest impact. They are intentionally coarse-grained, prioritizing clarity and consistency over precision.
+
+Tiers describe a service’s **intrinsic importance** in steady-state operation and do not account for dependency relationships or change impact. Those concerns are handled separately through other signals, such as Change Risk.
+
+
 ## Tier 1 — Mission Critical
 - Core to the platform’s primary purpose
 - Outage results in total or near-total platform failure
