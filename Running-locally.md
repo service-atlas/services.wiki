@@ -9,7 +9,7 @@ To setup a backend only on your local environment you will need to do the follow
 2. Create a `.env` file that contains the following: 
 - `DB_URL`: typically `neo4j://neo4j`
 - `DB_USERNAME`: a username for your local neo4j instance
-- 'DB_PASSWORD`: a password for your local neo4j instance
+- `DB_PASSWORD`: a password for your local neo4j instance
 3. Copy the following yaml into a new `compose.yml` file
 
 ```yaml
