@@ -74,7 +74,7 @@ manages payment authorization flows, and communicates with Stripe.
 
 ---
 
-# Runtime And Platform Requirements
+## Runtime And Platform Requirements
 
 Document the runtime and platform versions required to build and operate the service.
 
@@ -105,7 +105,7 @@ Runtime Requirements
 
 ---
 
-# Getting Started
+## Getting Started
 
 Provide enough information for a new engineer to get the service running locally.
 
@@ -129,7 +129,7 @@ dotnet run
 
 ---
 
-# Deployment Information
+## Deployment Information
 
 Document how the service is deployed and operated.
 
@@ -143,7 +143,7 @@ Examples:
 
 ---
 
-# Operational Information
+## Operational Information
 
 Include important operational details such as:
 
@@ -163,7 +163,7 @@ Examples:
 
 ---
 
-# Ownership Information
+## Ownership Information
 
 Document:
 
@@ -182,7 +182,7 @@ On-Call: PagerDuty - Payments Primary
 
 ---
 
-# SBOM And Security Information
+## SBOM And Security Information
 
 If available, repositories are encouraged to expose:
 
@@ -203,7 +203,7 @@ This information should remain repository-centric rather than being modeled dire
 
 ---
 
-# Critical Project Information
+## Critical Project Information
 
 The README should also document any information considered operationally important for engineers interacting with the system.
 
