@@ -62,8 +62,7 @@ Clearly explain:
 
 - what the service does
 - what business capability it supports
-- what systems depend on it
-- any critical upstream or downstream dependencies
+- relevant external dependencies
 
 Example:
 
